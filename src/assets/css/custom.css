@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@import "shadcn/tailwind.css";
+
+:root {
+    --gray: #474B57;
+    --gray-hover: black;
+}
+
+html {
+    overflow-y: scroll !important;
+    scroll-behavior: smooth !important;
+}
+
+.container {
+    max-width: 1400px;
+    @apply mx-auto px-5;
+}
+
+.sectionMargin {
+    margin-top: 15rem !important;
+    margin-bottom: 15rem !important;
+}
+
+.description {
+    color: #5C5F6A;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+
+/* nav */
+
+.navtext {
+    color: var(--gray);
+}
+
+.navtext:hover {
+    color: var(--gray-hover);
+}
+
+.navtext:focus {
+    color: var(--gray-hover);
+}
+
+
+/* Hero section */
+
+.hero-bg {
+    background-color: #F6F6F6;
+}
+
+/* Footer  */
+
+.footerIcon {
+    color: #5C5F6A;
+    font-size: 1.8rem;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.footerIcon:hover {
+    color: #45484f;
+}
+
+.footerHeading {
+    color: #878A92;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.footerPaymentIcon {
+    color: #2d2f32;
+    font-size: 2.5rem;
+    transition: 0.5s;
+}
+
+.footerPaymentIcon:hover {
+    color: #54585f;
+}
+
+/* Scroll fade mask */
+.scroll-fade {
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 24px,
+        black calc(100% - 24px),
+        transparent 100%
+    );
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 24px,
+        black calc(100% - 24px),
+        transparent 100%
+    );
+}
